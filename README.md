@@ -1,6 +1,6 @@
 # NIST CSF 2.0 Cybersecurity Gap Assessment & Remediation Roadmap
 
-![CHMart NIST CSF 2.0 Maturity Radar: Baseline vs. 90-Day Target](assets/csf-radar-chart.png)
+![CHMart NIST CSF 2.0 Maturity Radar: Baseline vs. 90-Day Target](assets/csf-maturity-chart.png)
 
 ## Goal
 Conduct an end-to-end **NIST Cybersecurity Framework (CSF) 2.0 Gap Assessment** for a mid-sized e-commerce organization, quantify control maturity across all six core functions (**Govern, Identify, Protect, Detect, Respond, Recover**), cross-map evaluated controls to **SOC 2** and **ISO/IEC 27001:2022**, and deliver an executive-ready **90-day remediation roadmap** backed by auditable evidence requirements.
